@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "lint": "next lint",
     "generate": "prisma generate",
     "migrate": "prisma migrate dev",
